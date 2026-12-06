@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karim Haidari Portfolio</title>
+<meta name="description" content="Karim Haidari, cybersecurity student at the University of Tulsa. Writing as Defense: a portfolio of STEM and business writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a professional security briefing: calm, exact, personal at the centre
+   IDEA   defense in depth: five layers of protection, with a real reader at the core
+   PICTURE concentric rings, one per layer of the portfolio, the reader as the red core
+   COLOUR white ground, prussian blue fields, carmine (from the painting) marks the reader
+   TYPE   Archivo for headings and labels, Source Serif 4 for reading
+   LAYOUT rings left, name and layer key right; one column below 760px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1218);--ink:light-dark(#10131a,#e8ecf2);--mut:light-dark(#4a5363,#a3adbd);--blue:light-dark(#0b4f8a,#5ea3e6);--deep:light-dark(#0a2f55,#0a1b2e);--red:light-dark(#c1121f,#ff5a63);--tint:light-dark(#eef4fa,#141c26);--line:light-dark(#d5dde7,#26313f);--paper:light-dark(#f6f8fb,#111821)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.sans{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.015em}
+a{color:var(--blue)}
+img{max-width:100%;display:block}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;padding:12px max(5vw,16px);max-width:none}
+.brand{font:700 17px Archivo,sans-serif;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand svg{flex:none}
+.nav a.l{font:600 15px Archivo,sans-serif;color:var(--mut);text-decoration:none;padding:6px 0}
+.nav a.l:hover{color:var(--blue)}
+.nav a.l.on{color:var(--ink);box-shadow:inset 0 -3px 0 var(--red)}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="var(--blue)" stroke-width="2"/><circle cx="13" cy="13" r="7.5" fill="none" stroke="var(--blue)" stroke-width="2" opacity=".6"/><circle cx="13" cy="13" r="3.2" fill="var(--red)"/></svg>Karim Haidari</a>
+    <a class="l" data-v="home" href="#preface">Preface</a>
+    <a class="l" data-v="work" href="#work">The work</a>
+    <a class="l" data-v="refs" href="#references">References</a>
+  </div>
+</nav>
+
+<main id="home">
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-block:clamp(28px,4vw,52px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:center}
+.rings{width:100%;max-width:330px;aspect-ratio:1;justify-self:center}
+.rings circle.r{fill:none;stroke-width:var(--w);transition:stroke-opacity .2s}
+.rings .pulse{transform-origin:260px 260px;animation:pulse 3.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.9);opacity:0}}
+.hero h1{font-size:clamp(38px,5vw,58px);line-height:1.02;margin:0 0 14px;font-weight:800}
+.hero .who{display:flex;gap:16px;align-items:center;margin-bottom:22px}
+.hero .who img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.85)}
+.hero .who p{margin:0;font:500 16px/1.4 Archivo,sans-serif;color:#c9d8ea}
+.kl{margin:18px 0 0;font:500 16px/1.5 Archivo,sans-serif;color:#c9d8ea;max-width:52ch}
+.key{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:2px}
+.key a{display:grid;grid-template-columns:20px auto minmax(0,1fr);gap:12px;align-items:center;color:#fff;text-decoration:none;padding:9px 12px;border-radius:8px;font:600 16px Archivo,sans-serif}
+.key a:hover,.key a:focus-visible{background:rgba(255,255,255,.09)}
+.key i{width:16px;height:16px;border-radius:50%;border:4px solid var(--c)}
+.key span{font-weight:500;color:#b9cbe0;font-size:14px;text-align:right}
+.key b{font:inherit;white-space:nowrap}
+@media(max-width:520px){.key a{grid-template-columns:20px minmax(0,1fr)}.key span{grid-column:2;text-align:left}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.rings{max-width:240px;order:2}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <svg class="rings" viewBox="0 0 520 520" role="img" aria-label="Five concentric rings, one for each layer of this portfolio, with the reader as a red point at the centre">
+      <circle class="r" data-l="5" cx="260" cy="260" r="236" stroke="#5ea3e6" stroke-opacity=".28" style="--w:34"/>
+      <circle class="r" data-l="4" cx="260" cy="260" r="192" stroke="#5ea3e6" stroke-opacity=".4" style="--w:34"/>
+      <circle class="r" data-l="3" cx="260" cy="260" r="148" stroke="#5ea3e6" stroke-opacity=".55" style="--w:34"/>
+      <circle class="r" data-l="2" cx="260" cy="260" r="104" stroke="#5ea3e6" stroke-opacity=".72" style="--w:34"/>
+      <circle class="r" data-l="1" cx="260" cy="260" r="60" stroke="#8cc2f2" stroke-opacity=".9" style="--w:34"/>
+      <circle class="pulse" cx="260" cy="260" r="26" fill="#ff5a63"/>
+      <circle cx="260" cy="260" r="24" fill="#c1121f"/>
+      <circle cx="260" cy="251" r="7" fill="#fff"/>
+      <path d="M246 272c2-9 8-13 14-13s12 4 14 13z" fill="#fff"/>
+    </svg>
+    <div>
+      <div class="who"><img src="img/headshot.webp" alt="Headshot of Karim Haidari in a black blazer over a white shirt" width="76" height="76"><p>Cybersecurity, University of Tulsa<br>ENGL 2093 · STEM and Business Writing · Fall 2026</p></div>
+      <h1>Writing as Defense</h1>
+      <p class="kl">My nine pieces are grouped into five layers, like the layers of protection in a security system. Click a layer to see its pieces.</p>
+      <ul class="key" id="key"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.pre .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(28px,5vw,72px);align-items:start}
+.pre h2{font-size:clamp(32px,4vw,44px);line-height:1.08;margin:0 0 8px}
+.pre .meta{font:500 15px Archivo,sans-serif;color:var(--mut);margin:0 0 28px}
+.pre h3{font-size:22px;margin:34px 0 8px;line-height:1.2}
+.pre p{margin:0 0 16px;max-width:68ch}
+.pre ul{max-width:66ch;padding-left:20px}
+.pre li{margin-bottom:8px}
+.facts{position:sticky;top:92px;display:grid;gap:14px}
+.fact{background:var(--tint);border-radius:12px;padding:18px 20px}
+.fact b{display:block;font:800 clamp(30px,3.4vw,40px)/1 Archivo,sans-serif;color:var(--blue);letter-spacing:-.02em;white-space:nowrap}
+.fact.red b{color:var(--red)}
+.fact span{display:block;font:500 14px/1.4 Archivo,sans-serif;color:var(--mut);margin-top:8px}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font:700 16px Archivo,sans-serif;margin-top:12px}
+.cta:hover{background:var(--deep)}
+.ai{border-left:4px solid var(--blue);background:var(--paper);padding:14px 18px;font-size:15px;margin-top:28px;max-width:68ch}
+@media(max-width:900px){.pre .wrap{grid-template-columns:minmax(0,1fr)}.facts{position:static;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+</style>
+<section class="band pre" id="preface">
+  <div class="wrap">
+    <article>
+      <h2>Preface: writing is a layer of defense</h2>
+      <p class="meta">Karim Haidari · Dr. Connelly · ENGL 2093-07 · December 2026 · APA style</p>
+
+      <p>This portfolio is a showcase of the work I am proudest of from STEM and Business Writing. It is organized around one claim: <strong>in cybersecurity, a risk that nobody understands never gets fixed, so clear writing is itself a layer of defense.</strong> Security teams protect systems with "defense in depth," several layers that each stop what the last one missed. My work this semester builds the same kind of layers, with a real reader at the centre.</p>
+
+      <h3>The course taught me to start with the reader</h3>
+      <p>Before this class, I treated writing as the part that came after the technical work. This semester I wrote for a hiring manager, a classroom audience, a professor, a person looking at a painting, and an older adult who might answer a scam call. Our textbook says audience is "the most important consideration in planning, writing, and reviewing a document" (Hamlin et al., 2022). I learned that the same fact has to be written differently for each of those readers, or it does not protect anyone.</p>
+
+      <h3>Nine pieces, five layers</h3>
+      <p>The pieces below are grouped into five layers. Each one shows a different part of my writing, and each page opens the full document, every page or slide, with a short card naming the reader, the risk, my approach and the result. I use APA style here because it is the standard in computing and the social sciences, and it is the style of my main research paper.</p>
+      <ul>
+        <li><strong>Know the reader:</strong> my Resume, Professional Bio and Job Ad Analysis, written for a hiring manager with very little time.</li>
+        <li><strong>Explain the threat:</strong> Project 2, my presentation on the Oklahoma Cyber Innovation Institute (OCII).</li>
+        <li><strong>Reason about harm:</strong> my Prospectus and Project 3, an ethics paper on AI-powered scams.</li>
+        <li><strong>Create:</strong> Project 1, my painting and reflection, and Short Paper 2 on AI and art.</li>
+        <li><strong>Deploy:</strong> ScamOwl, a scam-alert app I am building outside of class.</li>
+      </ul>
+
+      <h3>The evidence: specific readers, specific results</h3>
+      <p>Project 2 is my clearest example. I toured OCII and interviewed its Director of Operations, Matthew Ingram. I opened with one number, 346,000 break-in attempts on a decoy server in 24 hours (Haidari, 2026c), because a number people can picture does more than a definition of a "honeypot," a fake server built to attract attackers. In my Job Ad Analysis, I did not list tools. I matched one project to the posting: NetworkGraph, which maps 39 virtual networks and 254 connections (Haidari, 2026a). Our textbook says technical documents should be "user friendly" and help the reader act (Gross et al., 2022), and one specific result helps a recruiter act faster than a list.</p>
+      <p>My ethics work is where defense became personal. In 2025 the FBI tied about $893 million in losses to AI-related fraud, and people over 60 lost about $352 million of it (Haidari, 2026d). McKinney (2022) writes that ethics in technical writing "applies to how you present, arrange, and emphasize your ideas," so I tried to show the scale of the harm without treating older adults as helpless. My position is shared responsibility, with safeguards people control themselves.</p>
+
+      <h3>Mastery, honestly</h3>
+      <p>I would call my audience analysis and my use of data mastered, because I can point to the decisions in every piece. My research writing is proficient and on its way to mastery: Project 3 taught me to argue the other side fairly, which did not come naturally when I care this much about a topic. Creativity surprised me. Chiang (2019) shows that a memory can be true in feeling even when it is not accurate in fact, and my painting's red sky works that way. Chiang (2024) argues that art comes from the many choices a person makes, and I now see a slide deck or a resume the same way: every choice protects the reader's attention or wastes it.</p>
+
+      <h3>Where this goes next</h3>
+      <p>I graduate in December 2027 and want to work in security engineering, where most of my work will reach people through writing: incident reports for managers, fix lists for business owners and warnings for people who will never read a technical manual. ScamOwl is the start of that. It turns my research into plain-language alerts for real families. This portfolio is my proof that I can write the layer of defense that people actually read.</p>
+      <p><a class="cta" href="#work">See the work, layer by layer &rarr;</a></p>
+
+    </article>
+    <aside class="facts" aria-label="Key figures from the portfolio">
+      <div class="fact"><b>346,000</b><span>break-in attempts on one OCII decoy server in 24 hours · Project 2</span></div>
+      <div class="fact red"><b>$893M</b><span>2025 losses the FBI tied to AI-related fraud; $352M from people over 60 · Project 3</span></div>
+      <div class="fact"><b>39 · 254</b><span>virtual networks and peering connections mapped by NetworkGraph · Job Ad Analysis</span></div>
+      <div class="fact"><b>9 pieces</b><span>five layers, eight from class and one from outside</span></div>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--bg);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px -14px rgba(11,47,85,.45)}
+.card .th{aspect-ratio:16/10;background:var(--tint);overflow:hidden;display:flex;align-items:flex-start;justify-content:center}
+.card .th img{width:86%;margin-top:7%;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.card .th img.full{width:100%;margin:0;height:100%;object-fit:cover}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .ly{font:600 13px Archivo,sans-serif;color:var(--c2);display:flex;gap:8px;align-items:center}
+.card .ly i{width:12px;height:12px;border-radius:50%;border:3px solid var(--c)}
+.card .ca{font:600 13px/1.35 Archivo,sans-serif;color:var(--red)}
+.card h3{margin:0;font-size:20px;line-height:1.2}
+.card p{margin:0;font:500 15px/1.45 Archivo,sans-serif;color:var(--mut)}
+.backp{display:inline-flex;align-items:center;min-height:44px;font:600 15px Archivo,sans-serif;text-decoration:none;margin-bottom:6px}
+.works h2{font-size:clamp(32px,4vw,44px);line-height:1.08;margin:0 0 6px}
+.works .lead{color:var(--mut);margin:0 0 34px;max-width:64ch}
+.lg{margin:0 0 44px}
+.idx{border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin:0 0 40px;background:var(--paper)}
+.idx summary{font:700 17px Archivo,sans-serif;cursor:pointer;padding:10px 0;min-height:44px}
+.idx table{width:100%;border-collapse:collapse;font:500 15px/1.4 Archivo,sans-serif;margin-bottom:12px}
+.idx th{text-align:left;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--line)}
+.idx td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.idx td a{font-weight:700;text-decoration:none}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut)}}
+.lg header{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}
+.lg h3{margin:0;font-size:24px;display:flex;gap:10px;align-items:center}
+.lg h3 i{flex:none;width:18px;height:18px;border-radius:50%;border:5px solid var(--c)}
+.lg header p{margin:0;font:500 15px/1.4 Archivo,sans-serif;color:var(--mut)}
+.card .pg{margin-top:auto;padding-top:8px;font:600 14px Archivo,sans-serif;color:var(--blue)}
+</style>
+<section class="band works pv" id="work">
+  <div class="wrap">
+    <a class="backp" href="#preface">&larr; Back to the preface</a>
+    <h2>The work</h2>
+    <p class="lead">Nine pieces from Fall 2026, grouped into five layers of defense, from the outside in. Every piece opens the complete document.</p>
+    <details class="idx" open><summary>Where each piece comes from in ENGL 2093</summary><div class="scroll"><table class="stack"><thead><tr><th>Piece on this site</th><th>Class assignment</th><th>Layer</th></tr></thead><tbody id="idx"></tbody></table></div></details>
+    <div id="bylayer"></div>
+  </div>
+</section>
+
+<style>
+.refs{background:var(--paper)}
+.refs h2{font-size:30px;margin:0 0 18px}
+.refs p{margin:0 0 12px;padding-left:2em;text-indent:-2em;max-width:80ch;font-size:16px;overflow-wrap:anywhere}
+</style>
+<section class="band refs pv" id="references">
+  <div class="wrap">
+    <h2>References</h2>
+    <p>Chiang, T. (2019). The truth of fact, the truth of feeling. In <i>Exhalation: Stories</i>. Alfred A. Knopf.</p>
+    <p>Chiang, T. (2024, August 31). Why A.I. isn't going to make art. <i>The New Yorker</i>. https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art</p>
+    <p>Gross, A., Hamlin, A., Rubio, C., DeSilva, M., Pattison, K., &amp; Hagstrom-Schmidt, N. (2022). Characteristics and conventions. In M. McKinney, K. Pattison, S. LeMire, K. Anders, &amp; N. Hagstrom-Schmidt (Eds.), <i>Howdy or hello? Technical and professional communication</i> (2nd ed.). Texas A&amp;M University. https://pressbooks.pub/howdyorhello/</p>
+    <p>Haidari, K. (2026a). <i>Job ad analysis</i> [Unpublished course paper]. ENGL 2093, University of Tulsa.</p>
+    <p>Haidari, K. (2026b). <i>Reflection on Darakht-e Wa'da (The tree of promises)</i> [Unpublished course paper]. ENGL 2093, University of Tulsa.</p>
+    <p>Haidari, K. (2026c, October). <i>Research in action: Inside the Oklahoma Cyber Innovation Institute</i> [Class presentation]. ENGL 2093, University of Tulsa.</p>
+    <p>Haidari, K. (2026d). <i>Who protects the vulnerable? The ethics of AI-powered scams against older adults and low-income families</i> [Unpublished course paper]. ENGL 2093, University of Tulsa.</p>
+    <p>Hamlin, A., Rubio, C., DeSilva, M., McMurrey, D., Pattison, K., &amp; Hagstrom-Schmidt, N. (2022). Audience. In M. McKinney, K. Pattison, S. LeMire, K. Anders, &amp; N. Hagstrom-Schmidt (Eds.), <i>Howdy or hello? Technical and professional communication</i> (2nd ed.). Texas A&amp;M University. https://pressbooks.pub/howdyorhello/?p=33</p>
+    <p>McKinney, M. (2022). Applying ethics in technical and professional communication. In M. McKinney, K. Pattison, S. LeMire, K. Anders, &amp; N. Hagstrom-Schmidt (Eds.), <i>Howdy or hello? Technical and professional communication</i> (2nd ed.). Texas A&amp;M University. https://pressbooks.pub/howdyorhello/?p=38</p>
+  </div>
+</section>
+
+<style>
+#view,.pv{display:none}
+body[data-v=work] #home,body[data-v=refs] #home,body[data-v=item] #home{display:none}
+body[data-v=work] #work,body[data-v=refs] #references,body[data-v=item] #view{display:block}
+.vh{background:var(--deep);color:#fff}
+.vh .back{display:inline-flex;align-items:center;gap:8px;color:#c9d8ea;text-decoration:none;font:600 15px Archivo,sans-serif;min-height:44px}
+.vh .ly{font:600 15px Archivo,sans-serif;color:#b9cbe0;display:flex;gap:8px;align-items:center;margin-top:6px}
+.vh .ly i{width:14px;height:14px;border-radius:50%;border:4px solid var(--c)}
+.vh h1{font-size:clamp(32px,4.4vw,52px);line-height:1.05;margin:8px 0 22px;font-weight:800}
+.vca{margin:-10px 0 20px;font:500 16px Archivo,sans-serif;color:#c9d8ea}
+.vca b{color:#fff}
+.brief{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;border-radius:12px;overflow:hidden}
+.brief div{background:rgba(255,255,255,.08);padding:14px 16px}
+.brief dt{font:700 13px Archivo,sans-serif;color:#8cc2f2;margin-bottom:4px}
+.brief dd{margin:0;font:500 16px/1.4 Archivo,sans-serif}
+.why{margin:22px 0 0;max-width:70ch;color:#dbe6f2}
+.why b{color:#fff;font-family:Archivo,sans-serif}
+@media(max-width:820px){.brief{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.brief{grid-template-columns:minmax(0,1fr)}}
+.docs{background:var(--paper)}
+.doc{margin:0 auto 46px;max-width:900px}
+.doc h2{font-size:24px;margin:0 0 4px}
+.doc .n{font:500 15px Archivo,sans-serif;color:var(--mut);margin:0 0 18px}
+.dl{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;margin-right:10px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font:600 14px Archivo,sans-serif}
+.dl:hover{background:var(--deep)}
+.page{margin:0 0 22px;background:#fff;box-shadow:0 2px 14px rgba(10,30,60,.14);border-radius:3px}
+.page img{width:100%;height:auto}
+.plabel{font:500 13px Archivo,sans-serif;color:var(--mut);text-align:right;margin:-14px 0 18px}
+.deck{max-width:1100px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:10px;scrollbar-width:thin}
+.track figure{flex:0 0 100%;scroll-snap-align:center;margin:0;min-width:0}
+.track img{width:100%;height:auto;border-radius:6px;box-shadow:0 2px 14px rgba(10,30,60,.18);background:#fff}
+.dctl{display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+.dctl button{font:600 15px Archivo,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.dctl button:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.dctl output{font:600 15px Archivo,sans-serif;color:var(--mut);white-space:nowrap}
+.art{max-width:1000px;margin:0 auto 46px}
+.art img{width:100%;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.art figcaption{font:500 14px Archivo,sans-serif;color:var(--mut);margin-top:10px}
+.so{max-width:1000px;margin:0 auto}
+.so h2{font-size:26px;margin:30px 0 10px}
+.so p{margin:0 0 14px}
+.soi{font-size:19px;line-height:1.6}
+.flow{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.flow li{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:14px}
+.flow b{display:block;font:700 18px Archivo,sans-serif;margin-bottom:4px}
+.flow span{font:500 15px/1.45 Archivo,sans-serif;color:var(--mut)}
+.smp{font:500 14px Archivo,sans-serif;color:var(--mut);margin:18px 0 0}
+.flow{margin-bottom:4px!important}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.phone{max-width:330px;margin:0 auto;background:#0f1722;border-radius:34px;padding:14px;box-shadow:0 14px 36px -12px rgba(10,30,60,.45)}
+.pbar{display:flex;justify-content:space-between;color:#c9d8ea;font:600 13px Archivo,sans-serif;padding:4px 12px 10px}
+.alert{background:#fff;color:#10131a;border-radius:18px;padding:16px;border-left:6px solid #c1121f}
+.alert b{font:700 16px Archivo,sans-serif;color:#c1121f}
+.alert p{margin:4px 0 8px;font:500 13px Archivo,sans-serif;color:#4a5363;overflow-wrap:anywhere}
+.alert ul{margin:0;padding-left:18px;font:500 14px/1.45 Archivo,sans-serif}
+.act{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.act span{font:600 13px Archivo,sans-serif;padding:8px 12px;border-radius:999px;background:#eef4fa;color:#0b4f8a}
+.rep{background:#fff;color:#10131a;border-radius:18px;padding:14px 16px;margin-top:10px}
+.rep b{font:700 15px Archivo,sans-serif}
+.rn{display:flex;justify-content:space-between;margin-top:8px;font:500 13px Archivo,sans-serif;color:#4a5363}
+.rn em,.tiles em{display:block;font:800 24px Archivo,sans-serif;font-style:normal;color:#0b4f8a}
+.dash{background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 14px 36px -18px rgba(10,30,60,.4)}
+.dh{background:var(--deep);color:#fff;font:700 15px Archivo,sans-serif;padding:12px 16px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line)}
+.tiles div{background:var(--bg);padding:14px;font:500 13px/1.35 Archivo,sans-serif;color:var(--mut)}
+.tiles div:last-child em{color:var(--red)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid var(--line);font:500 14px Archivo,sans-serif;color:var(--mut);flex-wrap:wrap}
+.row b{color:var(--ink)}
+.cap{font:500 15px/1.5 Archivo,sans-serif;color:var(--mut);margin-top:14px}
+@media(max-width:780px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.tl b{font:700 15px Archivo,sans-serif;color:var(--blue);white-space:nowrap}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.feat div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.feat h3{margin:0 0 4px;font-size:17px}
+.feat p{margin:0;font:500 15px/1.45 Archivo,sans-serif;color:var(--mut)}
+.nextp{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.nextp a{font:600 16px Archivo,sans-serif;text-decoration:none;padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:var(--bg);min-height:44px}
+</style>
+<div id="view" aria-live="polite"></div>
+
+<style>
+footer{background:var(--deep);color:#c9d8ea;font:500 15px/1.6 Archivo,sans-serif}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;align-items:start}
+footer h4{margin:0 0 8px;font:700 13px Archivo,sans-serif;color:#8cc2f2}
+footer p{margin:0}
+footer a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:32px}
+footer a:hover{text-decoration:underline}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div><h4>About</h4><p><strong style="color:#fff">Karim Haidari</strong><br>B.S. Cybersecurity, University of Tulsa<br>Expected December 2027</p></div>
+    <div><h4>Contact</h4><p><a href="mailto:kah3271@utulsa.edu">&#9993; kah3271@utulsa.edu</a><br><a href="https://github.com/KarimHaidari2">&#8599; github.com/KarimHaidari2</a></p></div>
+    <div><h4>Course</h4><p>ENGL 2093: STEM and Business Writing<br>Project 4 Portfolio · Fall 2026</p></div>
+  </div>
+</footer>
+
+<script>
+{
+const L=[
+ {n:1,id:"reader",name:"Know the reader",sub:"Who is reading, and what do they need in seconds?",c:"#8cc2f2",c2:"var(--blue)"},
+ {n:2,id:"threat",name:"Explain the threat",sub:"Turn a technical risk into something people can picture.",c:"#5ea3e6",c2:"var(--blue)"},
+ {n:3,id:"harm",name:"Reason about harm",sub:"Decide who is responsible, with evidence and fairness.",c:"#3d7fc0",c2:"var(--blue)"},
+ {n:4,id:"create",name:"Create",sub:"Use feeling, image and choice to say what facts cannot.",c:"#c1121f",c2:"var(--red)"},
+ {n:5,id:"deploy",name:"Deploy",sub:"Put the writing to work protecting real people.",c:"#0b4f8a",c2:"var(--blue)"}
+];
+const W=[
+ {id:"resume",l:1,t:"Resume",cover:"resume-1",
+  b:["Recruiter scanning for six seconds","Skills buried in a wall of text","One page, results first, real numbers","15 scam domains, 50+ wallets, PayPal letter"],
+  why:"It is the document every other piece supports. I chose it because each line names something I did and what it changed. My phone number is hidden here for privacy.",
+  docs:[{h:"Resume",p:"resume",n:1}]},
+ {id:"bio",l:1,t:"Professional Bio",cover:"bio-1",
+  b:["Event host, colleague or new team","A list of jobs with no person in it","Third person, one quote, an at-a-glance column","“Security is ultimately about protecting people.”"],
+  why:"The bio shows the person behind the resume. It is where I first wrote the idea this whole portfolio is built on.",
+  docs:[{h:"Professional Bio",p:"bio",n:1}]},
+ {id:"job-ad",l:1,t:"Job Ad Analysis",cover:"jobad-1",
+  b:["Apptegy hiring manager","A generic “I am a good fit”","One real project matched to the posting","NetworkGraph: 39 VNets, 254 peerings"],
+  why:"It taught me that one specific result does more than a list of tools. I now write every application this way.",
+  docs:[{h:"Job Ad Analysis",p:"jobad",n:2}]},
+ {id:"project-2",l:2,t:"Project 2: Research in Action at OCII",cover:"p2slides-1",
+  b:["Classmates without a cyber background","“Honeypot” means nothing to them","Open with one number they can picture","346,000 attacks in 24 hours"],
+  why:"My strongest piece. I toured OCII, interviewed its Director of Operations, and found that OCII writes the same research six ways for six readers. The slides and the transcript count as one item.",
+  docs:[{h:"Slides",p:"p2slides",n:13,deck:1},{h:"Presentation transcript",p:"p2transcript",n:5}]},
+ {id:"prospectus",l:3,t:"Short Paper 4: Who Pays for the Lie?",cover:"sp4-1",
+  b:["Dr. Connelly, as my research reader","A topic too big to argue well","Test two frameworks before writing","A shared-responsibility plan"],
+  why:"The prospectus is where I planned the ethics paper. It shows how I narrowed a huge problem into one question I could answer.",
+  docs:[{h:"Ethical Paper Prospectus",p:"sp4",n:4}]},
+ {id:"project-3",l:3,t:"Project 3: Who Protects the Vulnerable?",cover:"p3-1",
+  b:["Academic and policy readers","Treating older adults as helpless","Data with dignity: harm and choice","10 sources, 4 peer-reviewed; $893M in losses"],
+  why:"The assignment I struggled with most. I care about this topic, so I had to argue the other side fairly and let evidence lead.",
+  docs:[{h:"Ethics Paper",p:"p3",n:12}]},
+ {id:"project-1",l:4,t:"Project 1: Darakht-e Wa’da",cover:"painting",full:1,
+  b:["A viewer looking at a painting","A feeling that facts cannot carry","Colour as meaning: red past, black strength","Acrylic on canvas, about a month of work"],
+  why:"“The Tree of Promises” in Dari. It shows me as a creator, and it taught me the choice behind every design: what to show and what to leave out.",
+  art:1,docs:[{h:"Artist’s Statement",p:"p1statement",n:1},{h:"Un-Essay Reflection",p:"p1reflection",n:5}]},
+ {id:"ai-art",l:4,t:"Short Paper 2: Can AI Create “Real” Art?",cover:"sp2-1",
+  b:["Classmates who use AI every day","Hype that skips the human choices","Chiang’s argument about choices","AI as a tool, with a person in control"],
+  why:"As a future security engineer I will use AI daily. This paper is where I decided I want to stay the one making the decisions.",
+  docs:[{h:"Short Paper 2",p:"sp2",n:3}]},
+ {id:"scamowl",l:5,t:"ScamOwl (outside of class)",cover:null,
+  b:["Older adults and their families","The scam reaches the inbox first","Plain-language alerts that explain why","Working prototype; presented to OCII"],
+  why:"My one outside item. It is the research from Layer 3 turned into a tool, and it is where my writing has to work for people who are scared and in a hurry.",
+  so:1,docs:[]}
+];
+const CA={resume:"ENGL 2093 assignment: Resume",bio:"ENGL 2093 assignment: Professional Bio","job-ad":"ENGL 2093 assignment: Job Ad Analysis","project-2":"Project 2: Investigating Research and Research Writing at UTulsa",prospectus:"Short Paper 4: Ethical Paper Prospectus","project-3":"Project 3: Ethics Paper","project-1":"Project 1: Un-Essay","ai-art":"Short Paper 2: Can AI Create \u201cReal\u201d Art?",scamowl:"Outside of class (the one outside text the assignment allows)"};
+const $=s=>document.querySelector(s);
+const lay=n=>L[n-1];
+const pages=d=>Array.from({length:d.n},(_,i)=>`img/${d.p}-${i+1}.webp`);
+
+const short={resume:"Resume",bio:"Bio","job-ad":"Job Ad","project-2":"OCII presentation",prospectus:"Prospectus","project-3":"Ethics paper","project-1":"Painting","ai-art":"AI & art",scamowl:"ScamOwl"};
+$("#key").innerHTML=L.map(l=>`<li><a href="#layer-${l.n}" data-l="${l.n}" style="--c:${l.c}"><i></i><b>${l.n}. ${l.name}</b><span>${W.filter(w=>w.l===l.n).map(w=>short[w.id]).join(" \u00b7 ")}</span></a></li>`).join("");
+const owlThumb=`<svg viewBox="0 0 320 200" width="100%" height="100%" aria-hidden="true"><rect width="320" height="200" fill="#0a2f55"/><circle cx="160" cy="104" r="58" fill="#0b4f8a"/><circle cx="138" cy="96" r="18" fill="#fff"/><circle cx="182" cy="96" r="18" fill="#fff"/><circle cx="138" cy="98" r="8" fill="#10131a"/><circle cx="182" cy="98" r="8" fill="#10131a"/><path d="M152 116l8 12 8-12z" fill="#ff5a63"/><path d="M112 62l20 18M208 62l-20 18" stroke="#8cc2f2" stroke-width="8" stroke-linecap="round"/></svg>`;
+const card=w=>{const l=lay(w.l);const np=w.docs.reduce((a,d)=>a+d.n,0);return `<a class="card" href="#${w.id}" style="--c:${l.c};--c2:${l.c2}"><div class="th">${w.cover?`<img class="${w.full?"full":""}" src="img/${w.cover}.webp" alt="" loading="lazy">`:owlThumb}</div><div class="bd"><span class="ca">${CA[w.id]}</span><h3>${w.t}</h3><p>${w.b[2]}</p><span class="pg">${w.so?"Open project brief":np>1?`Open all ${np} ${w.docs.some(d=>d.deck)?"slides and pages":"pages"}`:"Open the full page"}</span></div></a>`};
+$("#idx").innerHTML=W.map(w=>`<tr><td data-l="Piece"><a href="#${w.id}">${w.t}</a></td><td data-l="Assignment">${CA[w.id]}</td><td data-l="Layer">${w.l}. ${lay(w.l).name}</td></tr>`).join("");
+$("#bylayer").innerHTML=L.map(l=>`<section class="lg" id="layer-${l.n}" style="--c:${l.c}"><header><h3><i></i>Layer ${l.n}: ${l.name}</h3><p>${l.sub}</p></header><div class="grid">${W.filter(w=>w.l===l.n).map(card).join("")}</div></section>`).join("");
+
+const rings=[...document.querySelectorAll(".rings .r")];
+document.querySelectorAll(".key a").forEach(a=>{const n=a.dataset.l;const on=()=>rings.forEach(r=>r.style.strokeOpacity=r.dataset.l===n?"1":".15");const off=()=>rings.forEach(r=>r.style.strokeOpacity="");a.addEventListener("mouseenter",on);a.addEventListener("focus",on);a.addEventListener("mouseleave",off);a.addEventListener("blur",off)});
+
+const brief=w=>`<dl class="brief">${["Reader","Risk","How I explained it","Result"].map((h,i)=>`<div><dt>${h}</dt><dd>${w.b[i]}</dd></div>`).join("")}</dl>`;
+const docHTML=(d,k)=>d.deck?`<div class="doc deck"><h2>${d.h}</h2><p class="n"><a class="dl" href="files/${d.p}.pdf" download>Download PDF</a> ${d.n} slides · use the buttons or arrow keys</p><div class="track" id="tr${k}" tabindex="0" aria-label="${d.h}">${pages(d).map((s,i)=>`<figure><img src="${s}" alt="${d.h}, slide ${i+1} of ${d.n}" loading="${i<2?"eager":"lazy"}" width="1400" height="788"></figure>`).join("")}</div><div class="dctl"><button data-t="tr${k}" data-d="-1">Previous</button><button data-t="tr${k}" data-d="1">Next</button><output id="ctr${k}">Slide 1 of ${d.n}</output></div></div>`
+ :`<div class="doc"><h2>${d.h}</h2><p class="n"><a class="dl" href="files/${d.p}.pdf" download>Download PDF</a> ${d.n} page${d.n>1?"s":""}, complete</p>${pages(d).map((s,i)=>`<div class="page"><img src="${s}" alt="${d.h}, page ${i+1} of ${d.n}" loading="${i<1?"eager":"lazy"}" width="1105" height="1430"></div><p class="plabel">Page ${i+1} of ${d.n}</p>`).join("")}</div>`;
+const soHTML=`<div class="so">
+<p class="soi">ScamOwl is a scam-protection app I am building on my own. It watches a person's inbox, catches scams before they are opened, and explains each one in plain words, so the person learns instead of just being blocked. It serves two readers: the people it protects, and me as the owner who keeps them safe.</p>
+<h2>How it works</h2>
+<ol class="flow"><li><b>Scan</b><span>New email is checked automatically. Nothing to forward.</span></li><li><b>Explain</b><span>Each warning says what kind of scam it is and why.</span></li><li><b>Report</b><span>A short daily report shows what arrived and what was stopped.</span></li><li><b>Help</b><span>Mahi, the built-in assistant, answers questions about any message.</span></li></ol>
+<p class="smp">The two screens below are illustrations with sample data, not real users.</p>
+<div class="two">
+<section><h2>For the people it protects</h2>
+<div class="phone"><div class="pbar"><span>9:41</span><span>ScamOwl</span></div>
+<div class="alert"><b>Likely scam: fake delivery notice</b><p>From delivery-update@parcel-track.co</p><ul><li>The link goes to a look-alike site, not the real carrier</li><li>It asks for a card number to "release" a package</li><li>It uses a 24-hour deadline to rush you</li></ul><div class="act"><span>Moved to Blocked</span><span>Ask Mahi</span></div></div>
+<div class="rep"><b>Your daily report</b><div class="rn"><span><em>38</em>checked</span><span><em>2</em>flagged</span><span><em>1</em>blocked</span></div></div></div>
+<p class="cap">Written for someone who is worried and in a hurry: one clear verdict, three reasons, one next step.</p></section>
+<section><h2>For the owner</h2>
+<div class="dash"><div class="dh">Owner dashboard</div>
+<div class="tiles"><div><em>124</em>people protected</div><div><em>57</em>scams caught this week</div><div><em>1</em>person who may need help</div></div>
+<div class="row"><span>Most common scam</span><b>Fake delivery notices</b></div><div class="row"><span>Help alert</span><b>Reach out today</b></div><div class="row"><span>Privacy</span><b>Blocked details deleted after 12 hours</b></div></div>
+<p class="cap">Written for me as the owner: who is protected, what is trending, and who might need a call today.</p></section></div>
+<h2>How it grew</h2><ol class="tl">
+<li><b>Sep 2026</b><span>The idea: protect older adults from scams on every channel.</span></li>
+<li><b>Oct 30, 2026</b><span>Presented the concept to TU's Oklahoma Cyber Innovation Institute.</span></li>
+<li><b>Nov 2026</b><span>Built a working prototype connected to a live Gmail inbox.</span></li>
+<li><b>Dec 2026</b><span>Renamed ScamOwl and secured scamowl.app. Next: text and call protection on iPhone.</span></li></ol>
+<h2>Why it belongs in this portfolio</h2><p>Every warning ScamOwl writes is technical writing for the hardest reader there is: someone scared, rushed, and unsure what "phishing" means. Project 3 decided what the app protects. Project 2 taught me how it should speak.</p></div>`;
+
+function show(){
+ const h=decodeURIComponent(location.hash.slice(1));
+ const w=W.find(x=>x.id===h);
+ const nav=v=>{document.body.dataset.v=v;document.querySelectorAll(".nav a.l").forEach(a=>a.classList.toggle("on",a.dataset.v===v||(v==="item"&&a.dataset.v==="work")))};
+ if(!w){$("#view").innerHTML="";if(h==="work"){nav("work");window.scrollTo(0,0)}else if(/^layer-\d$/.test(h)){nav("work");document.getElementById(h).scrollIntoView()}else if(h==="references"){nav("refs");window.scrollTo(0,0)}else{nav("home");const t=h&&document.getElementById(h);t?t.scrollIntoView():window.scrollTo(0,0)}return}
+ const l=lay(w.l),i=W.indexOf(w),pv=W[i-1],nx=W[i+1];
+ $("#view").innerHTML=`<header class="band vh"><div class="wrap"><a class="back" href="#layer-${l.n}">\u2190 Back to Layer ${l.n}: ${l.name}</a><div class="ly" style="--c:${l.c}"><i></i>Layer ${l.n} · ${l.name}</div><h1>${w.t}</h1><p class="vca">From the class: <b>${CA[w.id]}</b></p>${brief(w)}<p class="why"><b>Why I chose it.</b> ${w.why}</p></div></header>
+ <section class="band docs">${w.art?`<figure class="art"><img src="img/painting.webp" alt="Acrylic painting Darakht-e Wa'da: a black silhouette of a person sitting under a tree on a hill against a deep red sky" width="1400" height="1051"><figcaption>Darakht-e Wa’da (The Tree of Promises), acrylic on canvas, 2026</figcaption></figure>`:""}${w.so?soHTML:""}${w.docs.map(docHTML).join("")}
+ <nav class="nextp" aria-label="More work">${pv?`<a href="#${pv.id}">← ${pv.t}</a>`:"<span></span>"}${nx?`<a href="#${nx.id}">${nx.t} →</a>`:`<a href="#references">References →</a>`}</nav></section>`;
+ nav("item");window.scrollTo(0,0);
+ document.querySelectorAll(".dctl button").forEach(b=>b.addEventListener("click",()=>step(b.dataset.t,+b.dataset.d)));
+ document.querySelectorAll(".track").forEach(t=>{const o=$("#c"+t.id);const n=t.children.length;const up=()=>{o.textContent=`Slide ${Math.round(t.scrollLeft/t.clientWidth)+1} of ${n}`};t.addEventListener("scroll",up,{passive:true});t.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();step(t.id,1)}if(e.key==="ArrowLeft"){e.preventDefault();step(t.id,-1)}})});
+}
+function step(id,d){const t=document.getElementById(id);const i=Math.round(t.scrollLeft/t.clientWidth)+d;const f=t.children[Math.max(0,Math.min(t.children.length-1,i))];t.scrollTo({left:f.offsetLeft-t.offsetLeft,behavior:"smooth"})}
+addEventListener("hashchange",show);show();
+}
+</script>
+</body>
+</html>
